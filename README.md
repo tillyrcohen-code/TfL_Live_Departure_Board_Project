@@ -2,7 +2,7 @@
 
 A real-time London Underground departure board featuring live station weather, dynamic background themes, and historical platform predictions.
 
-![London Transit Board Sunny Theme](sunny.png)
+![London Transit Board Homepage](homepage.png)
 
 ## Features
 * **Live TfL Departures:** Real-time arrival countdowns, destination information, and platform numbers across major London Underground lines.
