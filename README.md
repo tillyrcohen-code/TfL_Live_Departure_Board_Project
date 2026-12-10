@@ -5,7 +5,7 @@ A real-time London Underground departure board featuring live station weather, d
 ![London Transit Board Sunny Theme](sunny.png)
 
 ## Features
-* **Live TfL Departures:** Real-time arrival countdowns, destination information, and platform numbers across major London Underground lines (District, Victoria, Northern, Central, Jubilee, Piccadilly, and Elizabeth).
+* **Live TfL Departures:** Real-time arrival countdowns, destination information, and platform numbers across major London Underground lines.
 * **Real-Time Station Weather:** Pulls live temperature, wind speed, and conditions via the Open-Meteo API, dynamically changing the app's visual theme to match the weather.
 * **Platform History Tracking:** Uses a local SQLite database to track and predict frequent departure platforms.
 * **Auto-Refresh:** Built-in countdown timer that automatically keeps arrival boards up to date.
