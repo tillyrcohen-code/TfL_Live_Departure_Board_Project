@@ -12,7 +12,7 @@ A real-time London Underground departure board featuring live station weather, d
 
 ## Dynamic Weather Themes
 
-| Clear Sky Theme | Overcast Theme |
+| Sunny Theme | Overcast Theme |
 | :---: | :---: |
 | ![Sunny Theme](sunny.png) | ![Overcast Theme](overcast.png) |
 
